@@ -92,17 +92,17 @@ Gradescope.  See the [submission guidelines](submission_guidelines.md)
 
 ## Grading
 
-- 15% for lab/recitation days.
+- 100% for lab/recitation days.
   - Half of the lab grad is obtained by attending your lab/recitation.
     The other half is obtained by turning in the lab assignment on time.
   - Each lab is pass/fail (you turn it in on time or you don't), but
     you are allowed one free "dropped" lab
-- 30% Homework.
+- 0% Homework.
   - Late homework is not accepted, but you are allowed one free
     "dropped" homework. Your lowest-scoring homework will be
     automatically dropped.
-- 30% Midterms (2 midterms, each 15%)
-- 25% Final exam
+- 0% Midterms (2 midterms, each 15%)
+- 0% Final exam
 
 The overall grade may be **curved** as appropriate, but note that
 there is no set quota of A's, B's, etc., so you are not directly
